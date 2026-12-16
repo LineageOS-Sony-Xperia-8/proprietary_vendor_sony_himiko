@@ -7,6 +7,8 @@ PRODUCT_SOONG_NAMESPACES += \
 
 PRODUCT_COPY_FILES += \
     vendor/sony/himiko/proprietary/vendor/bin/hw/qcrild-himiko:$(TARGET_COPY_OUT_VENDOR)/bin/hw/qcrild-himiko \
+    vendor/sony/himiko/proprietary/vendor/bin/hw/vendor.semc.hardware.secd@1.0-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.semc.hardware.secd@1.0-service \
+    vendor/sony/himiko/proprietary/vendor/bin/netmgrd:$(TARGET_COPY_OUT_VENDOR)/bin/netmgrd \
     vendor/sony/himiko/proprietary/vendor/etc/486/ISO11000_2288x2288.ncf:$(TARGET_COPY_OUT_VENDOR)/etc/486/ISO11000_2288x2288.ncf \
     vendor/sony/himiko/proprietary/vendor/etc/486/ISO11000_2592x1944.ncf:$(TARGET_COPY_OUT_VENDOR)/etc/486/ISO11000_2592x1944.ncf \
     vendor/sony/himiko/proprietary/vendor/etc/486/ISO11000_3040x1712.ncf:$(TARGET_COPY_OUT_VENDOR)/etc/486/ISO11000_3040x1712.ncf \
@@ -125,7 +127,27 @@ PRODUCT_COPY_FILES += \
     vendor/sony/himiko/proprietary/vendor/etc/camera/s5k4h7yx_chromatix.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/s5k4h7yx_chromatix.xml \
     vendor/sony/himiko/proprietary/vendor/etc/camera/s5k4h8_chromatix.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/s5k4h8_chromatix.xml \
     vendor/sony/himiko/proprietary/vendor/etc/camera/sm23_camera_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/sm23_camera_config.xml \
+    vendor/sony/himiko/proprietary/vendor/etc/data/dsi_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/data/dsi_config.xml \
+    vendor/sony/himiko/proprietary/vendor/etc/data/netmgr_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/data/netmgr_config.xml \
     vendor/sony/himiko/proprietary/vendor/etc/default_volume_tables.xml:$(TARGET_COPY_OUT_VENDOR)/etc/default_volume_tables.xml \
+    vendor/sony/himiko/proprietary/vendor/etc/firmware/tzsuntory.b00:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/tzsuntory.b00 \
+    vendor/sony/himiko/proprietary/vendor/etc/firmware/tzsuntory.b01:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/tzsuntory.b01 \
+    vendor/sony/himiko/proprietary/vendor/etc/firmware/tzsuntory.b02:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/tzsuntory.b02 \
+    vendor/sony/himiko/proprietary/vendor/etc/firmware/tzsuntory.b03:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/tzsuntory.b03 \
+    vendor/sony/himiko/proprietary/vendor/etc/firmware/tzsuntory.b04:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/tzsuntory.b04 \
+    vendor/sony/himiko/proprietary/vendor/etc/firmware/tzsuntory.b05:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/tzsuntory.b05 \
+    vendor/sony/himiko/proprietary/vendor/etc/firmware/tzsuntory.b06:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/tzsuntory.b06 \
+    vendor/sony/himiko/proprietary/vendor/etc/firmware/tzsuntory.b07:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/tzsuntory.b07 \
+    vendor/sony/himiko/proprietary/vendor/etc/firmware/tzsuntory.mdt:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/tzsuntory.mdt \
+    vendor/sony/himiko/proprietary/vendor/etc/firmware/tztpm.b00:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/tztpm.b00 \
+    vendor/sony/himiko/proprietary/vendor/etc/firmware/tztpm.b01:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/tztpm.b01 \
+    vendor/sony/himiko/proprietary/vendor/etc/firmware/tztpm.b02:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/tztpm.b02 \
+    vendor/sony/himiko/proprietary/vendor/etc/firmware/tztpm.b03:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/tztpm.b03 \
+    vendor/sony/himiko/proprietary/vendor/etc/firmware/tztpm.b04:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/tztpm.b04 \
+    vendor/sony/himiko/proprietary/vendor/etc/firmware/tztpm.b05:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/tztpm.b05 \
+    vendor/sony/himiko/proprietary/vendor/etc/firmware/tztpm.b06:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/tztpm.b06 \
+    vendor/sony/himiko/proprietary/vendor/etc/firmware/tztpm.b07:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/tztpm.b07 \
+    vendor/sony/himiko/proprietary/vendor/etc/firmware/tztpm.mdt:$(TARGET_COPY_OUT_VENDOR)/etc/firmware/tztpm.mdt \
     vendor/sony/himiko/proprietary/vendor/etc/init/android.hardware.gatekeeper@1.0-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gatekeeper@1.0-service-qti.rc \
     vendor/sony/himiko/proprietary/vendor/etc/init/android.hardware.gnss@2.1-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gnss@2.1-service-qti.rc \
     vendor/sony/himiko/proprietary/vendor/etc/init/android.hardware.keymaster@4.0-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.keymaster@4.0-service-qti.rc \
@@ -172,6 +194,8 @@ PRODUCT_COPY_FILES += \
     vendor/sony/himiko/proprietary/vendor/firmware/tzfingerprint.b06:$(TARGET_COPY_OUT_VENDOR)/firmware/tzfingerprint.b06 \
     vendor/sony/himiko/proprietary/vendor/firmware/tzfingerprint.b07:$(TARGET_COPY_OUT_VENDOR)/firmware/tzfingerprint.b07 \
     vendor/sony/himiko/proprietary/vendor/firmware/tzfingerprint.mdt:$(TARGET_COPY_OUT_VENDOR)/firmware/tzfingerprint.mdt \
+    vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/android.hardware.keymaster@3.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/android.hardware.keymaster@3.0.so \
+    vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/android.hardware.keymaster@4.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/android.hardware.keymaster@4.0.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/android.hardware.radio.config@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/android.hardware.radio.config@1.0.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/android.hardware.radio.config@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/android.hardware.radio.config@1.1.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/android.hardware.radio.config@1.2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/android.hardware.radio.config@1.2.so \
@@ -183,14 +207,20 @@ PRODUCT_COPY_FILES += \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/android.hardware.radio@1.4.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/android.hardware.radio@1.4.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/android.hardware.secure_element@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/android.hardware.secure_element@1.0.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/android.hidl.safe_union@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/android.hidl.safe_union@1.0.so \
+    vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/android.system.net.netd@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/android.system.net.netd@1.0.so \
+    vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/android.system.net.netd@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/android.system.net.netd@1.1.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/android.system.suspend@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/android.system.suspend@1.0.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/ld-android.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/ld-android.so \
+    vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libQSEEComAPI.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libQSEEComAPI.so \
+    vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libandroid_net.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libandroid_net.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libbase.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libbase.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libbinder.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libbinder.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libbinderthreadstate.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libbinderthreadstate.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libc++.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libc++.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libcgrouprc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libcgrouprc.so \
+    vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libcneapiclient.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libcneapiclient.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libconfigdb.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libconfigdb.so \
+    vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libcrypto.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libcrypto.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libcutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libcutils.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libdevice_security_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libdevice_security_vendor.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libdiag.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libdiag.so \
@@ -202,12 +232,20 @@ PRODUCT_COPY_FILES += \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libhidltransport.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libhidltransport.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libhwbinder.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libhwbinder.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libidl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libidl.so \
+    vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libion.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libion.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libjson.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libjson.so \
+    vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libkeymasterdeviceutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libkeymasterdeviceutils.so \
+    vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libkeymasterprovision.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libkeymasterprovision.so \
+    vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libkeymasterutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libkeymasterutils.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/liblog.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/liblog.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/liblqe.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/liblqe.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libmdmdetect.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libmdmdetect.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libmiscta.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libmiscta.so \
+    vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libnetd_client.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libnetd_client.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libnetmgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libnetmgr.so \
+    vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libnetmgr_common.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libnetmgr_common.so \
+    vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libnetutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libnetutils.so \
+    vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libnlnetmgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libnlnetmgr.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libpdmapper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libpdmapper.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libpdnotifier.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libpdnotifier.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libperipheral_client.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libperipheral_client.so \
@@ -223,6 +261,8 @@ PRODUCT_COPY_FILES += \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libqmi_common_so.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libqmi_common_so.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libqmi_encdec.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libqmi_encdec.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libqmiservices.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libqmiservices.so \
+    vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libqti_vndfwk_detect.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libqti_vndfwk_detect.so \
+    vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libqtikeymaster4.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libqtikeymaster4.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libril-qc-hal-qmi.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libril-qc-hal-qmi.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libril-qc-ltedirectdisc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libril-qc-ltedirectdisc.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libril-qc-radioconfig.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libril-qc-radioconfig.so \
@@ -230,10 +270,13 @@ PRODUCT_COPY_FILES += \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libril.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libril.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/librilqmiservices.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/librilqmiservices.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/librilutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/librilutils.so \
+    vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/librmnetctl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/librmnetctl.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libsettings.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libsettings.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libsqlite.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libsqlite.so \
+    vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libsuntory.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libsuntory.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libsystem_health_mon.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libsystem_health_mon.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libtime_genoff.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libtime_genoff.so \
+    vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libtpm.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libtpm.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libutils.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libvndksupport.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libvndksupport.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/libxml.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/libxml.so \
@@ -242,9 +285,15 @@ PRODUCT_COPY_FILES += \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/qcrild_librilutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/qcrild_librilutils.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/qtibus.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/qtibus.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/qtimutex.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/qtimutex.so \
+    vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/vendor.qti.data.factory@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/vendor.qti.data.factory@2.0.so \
+    vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/vendor.qti.hardware.data.cne.internal.api@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/vendor.qti.hardware.data.cne.internal.api@1.0.so \
+    vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/vendor.qti.hardware.data.cne.internal.constants@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/vendor.qti.hardware.data.cne.internal.constants@1.0.so \
+    vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/vendor.qti.hardware.data.cne.internal.server@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/vendor.qti.hardware.data.cne.internal.server@1.0.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/vendor.qti.hardware.data.connection@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/vendor.qti.hardware.data.connection@1.0.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/vendor.qti.hardware.data.connection@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/vendor.qti.hardware.data.connection@1.1.so \
+    vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/vendor.qti.hardware.data.dynamicdds@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/vendor.qti.hardware.data.dynamicdds@1.0.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/vendor.qti.hardware.data.iwlan@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/vendor.qti.hardware.data.iwlan@1.0.so \
+    vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/vendor.qti.hardware.data.qmi@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/vendor.qti.hardware.data.qmi@1.0.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/vendor.qti.hardware.radio.am@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/vendor.qti.hardware.radio.am@1.0.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/vendor.qti.hardware.radio.ims@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/vendor.qti.hardware.radio.ims@1.0.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/vendor.qti.hardware.radio.ims@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/vendor.qti.hardware.radio.ims@1.1.so \
@@ -267,6 +316,8 @@ PRODUCT_COPY_FILES += \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/vendor.qti.hardware.radio.uim_remote_client@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/vendor.qti.hardware.radio.uim_remote_client@1.0.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/vendor.qti.hardware.radio.uim_remote_client@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/vendor.qti.hardware.radio.uim_remote_client@1.1.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/vendor.qti.hardware.radio.uim_remote_server@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/vendor.qti.hardware.radio.uim_remote_server@1.0.so \
+    vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/vendor.qti.ims.rcsconfig@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/vendor.qti.ims.rcsconfig@1.0.so \
+    vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/vendor.qti.latency@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/vendor.qti.latency@2.0.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/vendor.somc.hardware.radio@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/vendor.somc.hardware.radio@1.0.so \
     vendor/sony/himiko/proprietary/vendor/lib64/himiko-radio/vendor.somc.hardware.security.secd@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/himiko-radio/vendor.somc.hardware.security.secd@1.0.so \
     vendor/sony/himiko/proprietary/vendor/lib64/libpn557_fw.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpn557_fw.so \
